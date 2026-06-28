@@ -1,0 +1,500 @@
+Booking ID,Hotel Name,Guest Name,Check-in Date,Check-out Date,Room Type,No. of Guests,Country,Total Price (USD),Payment Status,Booking Source
+B011,Grand Ocean Hotel,Sofia Ricci,9/3/2025,9/6/2025,Deluxe,2,Italy,$450 ,Paid,App
+B012,Sunrise Inn,George Miller,9/4/2025,9/7/2025,Standard,1,USA,$300 ,Unpaid,Website
+B013,Elite Stay Hotel,Chen Liu,9/5/2025,9/10/2025,Suite,3,China,$725 ,Paid,Travel Agency
+B014,Blue Lagoon Resort,Marta Nowak,9/6/2025,9/9/2025,Deluxe,2,Poland,$420 ,Paid,App
+B015,Hotel Paradiso,Diego Costa,9/7/2025,9/8/2025,Standard,1,Brazil,$110 ,Paid,Walk-in
+B016,White Orchid Hotel,Hiroshi Yamamoto,9/8/2025,9/11/2025,Suite,4,Japan,$840 ,Unpaid,Website
+B017,City Comfort Hotel,Anna Schmidt,9/9/2025,9/13/2025,Deluxe,2,Germany,$600 ,Paid,Travel Agency
+B018,Azure Bay Hotel,Mohammed Ali,9/10/2025,9/14/2025,Standard,1,UAE,$420 ,Paid,App
+B019,Royal Crown Inn,Julia Roberts,9/11/2025,9/14/2025,Suite,2,UK,$750 ,Paid,Website
+B020,Palms Garden Resort,Raj Patel,9/12/2025,9/14/2025,Deluxe,3,India,$360 ,Unpaid,Walk-in
+B021,Casa Del Sol,Laura G�mez,9/13/2025,9/16/2025,Standard,2,Mexico,$270 ,Paid,Website
+B022,Emerald Stay,Tom� Nov�k,9/14/2025,9/15/2025,Standard,1,Czech Republic,$100 ,Paid,App
+B023,Imperial Hotel,Elena Petrova,9/15/2025,9/18/2025,Suite,2,Russia,$690 ,Unpaid,Travel Agency
+B024,Atlantic View Hotel,Nathan Brown,9/16/2025,9/20/2025,Deluxe,2,Canada,$640 ,Paid,Website
+B025,Nile River Lodge,Aliya Hussein,9/17/2025,9/19/2025,Standard,1,Egypt,$180 ,Paid,Walk-in
+B026,K-Sea Suites,Kim Min-Joon,9/18/2025,9/22/2025,Suite,4,South Korea,$920 ,Unpaid,App
+B027,Hotel Bella Vista,Isabella Rossi,9/19/2025,9/21/2025,Deluxe,2,Italy,$300 ,Paid,Travel Agency
+B028,Seabreeze Inn,Ethan Wilson,9/20/2025,9/22/2025,Standard,2,Australia,$220 ,Paid,Website
+B029,Mountview Hotel,Aisha Abdi,9/21/2025,9/25/2025,Suite,3,Kenya,$880 ,Paid,App
+B030,Luxury Hill Resort,Leon Dubois,9/22/2025,9/24/2025,Deluxe,2,France,$320 ,Unpaid,Walk-in
+B031,Scandinavian Stay,Sara Jensen,9/23/2025,9/26/2025,Standard,1,Denmark,$270 ,Paid,Website
+B032,Hotel Sol Mar,Miguel Santos,9/24/2025,9/27/2025,Suite,2,Spain,$740 ,Paid,App
+B033,Beirut Heights Hotel,Yara Haddad,9/25/2025,9/29/2025,Deluxe,3,Lebanon,$620 ,Unpaid,Travel Agency
+B034,Hotel Kaiserhof,Max Mustermann,9/26/2025,9/30/2025,Standard,1,Germany,$360 ,Paid,Website
+B035,Liberty Grand,Linda Taylor,9/27/2025,9/29/2025,Suite,2,USA,$500 ,Unpaid,App
+B036,Croatia Comfort Inn,Niko Kova?,9/28/2025,9/30/2025,Deluxe,2,Croatia,$310 ,Paid,Walk-in
+B037,Royal Lotus Hotel,Arjun Mehta,9/29/2025,10/2/2025,Standard,2,India,$360 ,Paid,Website
+B038,Green Oasis Resort,Samira Khan,9/30/2025,10/3/2025,Suite,4,Pakistan,$940 ,Unpaid,App
+B039,Munich Palace Hotel,Sophie M�ller,10/1/2025,10/4/2025,Deluxe,2,Germany,$450 ,Paid,Travel Agency
+B040,Holiday Central,Daniel Novak,10/2/2025,10/5/2025,Standard,1,Slovakia,$280 ,Paid,Website
+B081,Ocean View Resort,Emily Johnson,10/22/2025,10/25/2025,Deluxe,2,USA,$450 ,Paid,Website
+B082,Skyline Stay,Michael Brown,10/23/2025,10/27/2025,Suite,3,UK,"$1,250 ",Unpaid,App
+B083,Palm Tree Inn,Sophia Lee,10/24/2025,10/26/2025,Standard,1,India,$0.29 ,Paid,Travel Agency
+B084,Mountain Lodge,Liam Garcia,10/25/2025,10/30/2025,Suite,2,Germany,"$1,375 ",Paid,Walk-in
+B085,Riverfront Suites,Olivia Martinez,10/26/2025,10/28/2025,Deluxe,2,Canada,$225 ,Unpaid,Website
+B086,Aurora Inn,Noah Wilson,10/27/2025,10/29/2025,Standard,1,Australia,$130 ,Paid,App
+B087,Global Grand Hotel,Isabella Davis,10/28/2025,10/31/2025,Suite,4,Japan,$510 ,Paid,Travel Agency
+B088,Sunset Bay Resort,Ethan Miller,10/29/2025,11/2/2025,Deluxe,3,Brazil,$180 ,Unpaid,Walk-in
+B089,Emerald Palace,Mia Anderson,10/30/2025,11/3/2025,Suite,2,South Korea,$750 ,Paid,Website
+B090,Cityscape Hotel,Alexander Thomas,10/31/2025,11/4/2025,Standard,1,Mexico,$23.20 ,Paid,App
+B091,Mountain Lodge,Sarah Collins,11/1/2025,11/4/2025,Standard,1,UK,$375 ,Paid,App
+B092,Palm Tree Inn,James Anderson,11/2/2025,11/6/2025,Deluxe,2,USA,$600 ,Unpaid,Website
+B093,Skyline Stay,Emma Roberts,11/3/2025,11/5/2025,Suite,3,India,$18 ,Paid,Travel Agency
+B094,Ocean View Resort,Oliver Martinez,11/4/2025,11/8/2025,Deluxe,2,Canada,$390 ,Paid,Walk-in
+B095,Global Grand Hotel,Ava Thompson,11/5/2025,11/9/2025,Suite,4,Australia,$650 ,Unpaid,App
+B096,Sunset Bay Resort,William Hernandez,11/6/2025,11/7/2025,Standard,1,Mexico,$5.80 ,Paid,Website
+B097,Emerald Palace,Isabella Lopez,11/7/2025,11/10/2025,Deluxe,2,Germany,$495 ,Paid,Travel Agency
+B098,Riverfront Suites,Mason Clark,11/8/2025,11/11/2025,Suite,3,France,$825 ,Unpaid,Walk-in
+B099,Aurora Inn,Mia Scott,11/9/2025,11/12/2025,Standard,1,Japan,$51 ,Paid,App
+B100,Cityscape Hotel,Benjamin Lewis,11/10/2025,11/15/2025,Deluxe,2,China,$147 ,Paid,Website
+B101,Cityscape Hotel,Charlotte Evans,11/11/2025,11/14/2025,Standard,1,UK,$375 ,Paid,Website
+B102,Mountain Lodge,Jack Wright,11/12/2025,11/16/2025,Suite,3,USA,"$1,500 ",Unpaid,App
+B103,Palm Tree Inn,Amelia Harris,11/13/2025,11/15/2025,Deluxe,2,Canada,$225 ,Paid,Travel Agency
+B104,Skyline Stay,Henry Walker,11/14/2025,11/18/2025,Standard,1,India,$11.52 ,Paid,Walk-in
+B105,Global Grand Hotel,Evelyn Young,11/15/2025,11/20/2025,Suite,4,Australia,"$1,625 ",Unpaid,Website
+B106,Sunset Bay Resort,Owen King,11/16/2025,11/19/2025,Deluxe,2,Mexico,$34.80 ,Paid,App
+B107,Emerald Palace,Grace Scott,11/17/2025,11/21/2025,Standard,1,Germany,$440 ,Paid,Travel Agency
+B108,Riverfront Suites,Jacob Green,11/18/2025,11/22/2025,Suite,3,France,"$1,100 ",Unpaid,Walk-in
+B109,Aurora Inn,Chloe Adams,11/19/2025,11/21/2025,Deluxe,2,Japan,$102 ,Paid,Website
+B110,Cityscape Hotel,Leo Baker,11/20/2025,11/24/2025,Standard,1,China,$56 ,Paid,App
+B111,Mountain Lodge,Sofia Nelson,11/21/2025,11/26/2025,Suite,4,UK,"$1,875 ",Unpaid,Travel Agency
+B112,Palm Tree Inn,James Carter,11/22/2025,11/25/2025,Deluxe,2,USA,$450 ,Paid,Walk-in
+B113,Skyline Stay,Madison Mitchell,11/23/2025,11/28/2025,Standard,1,Canada,$300 ,Paid,Website
+B114,Global Grand Hotel,Liam Perez,11/24/2025,11/27/2025,Suite,3,India,$27.36 ,Unpaid,App
+B115,Sunset Bay Resort,Emily Roberts,11/25/2025,11/29/2025,Deluxe,2,Australia,$780 ,Paid,Travel Agency
+B116,Emerald Palace,Benjamin Turner,11/26/2025,11/30/2025,Standard,1,Mexico,$58 ,Paid,Walk-in
+B117,Riverfront Suites,Olivia Phillips,11/27/2025,12/1/2025,Suite,4,Germany,"$1,760 ",Unpaid,Website
+B118,Aurora Inn,Noah Campbell,11/28/2025,12/2/2025,Deluxe,2,France,$550 ,Paid,App
+B119,Cityscape Hotel,Grace Parker,11/29/2025,12/3/2025,Standard,1,Japan,$68 ,Paid,Travel Agency
+B120,Mountain Lodge,Jack Morris,11/30/2025,12/4/2025,Suite,3,China,$168 ,Paid,Walk-in
+B121,Ocean View Resort,Alice Bennett,12/1/2024,12/4/2024,Standard,1,USA,$300 ,Paid,Website
+B122,Skyline Stay,Brandon Cox,12/2/2024,12/5/2024,Deluxe,2,UK,$562.50 ,Unpaid,App
+B123,Palm Tree Inn,Charlotte Rivera,12/3/2024,12/7/2024,Suite,3,Canada,$675 ,Paid,Travel Agency
+B124,Mountain Lodge,Daniel James,12/4/2024,12/9/2024,Standard,1,India,$3.60 ,Paid,Walk-in
+B125,Global Grand Hotel,Emily Ward,12/5/2024,12/10/2024,Deluxe,2,Japan,$51 ,Paid,Website
+B126,Sunset Bay Resort,Felix Howard,12/6/2024,12/8/2024,Suite,3,Germany,$660 ,Unpaid,App
+B127,Riverfront Suites,Grace Adams,12/7/2024,12/11/2024,Standard,1,France,$440 ,Paid,Travel Agency
+B128,Aurora Inn,Harold Edwards,12/8/2024,12/13/2024,Deluxe,2,China,$420 ,Paid,Walk-in
+B129,Cityscape Hotel,Isabel Lee,12/9/2024,12/14/2024,Suite,4,Mexico,$116 ,Unpaid,Website
+B130,Ocean View Resort,Jacob Hall,12/10/2024,12/12/2024,Standard,1,Australia,$130 ,Paid,App
+B131,Skyline Stay,Karen Martin,12/11/2024,12/15/2024,Deluxe,2,Brazil,$240 ,Paid,Travel Agency
+B132,Palm Tree Inn,Liam King,12/12/2024,12/17/2024,Suite,3,South Korea,"$1,125 ",Unpaid,Walk-in
+B133,Mountain Lodge,Maya Scott,12/13/2024,12/16/2024,Standard,1,Italy,$330 ,Paid,Website
+B134,Global Grand Hotel,Nathan Reed,12/14/2024,12/18/2024,Deluxe,2,Pakistan,$3.48 ,Paid,App
+B135,Sunset Bay Resort,Olivia Gray,12/15/2024,12/19/2024,Suite,4,Kenya,$30.24 ,Unpaid,Travel Agency
+B136,Riverfront Suites,Paul Young,12/16/2024,12/21/2024,Standard,1,Poland,$120 ,Paid,Walk-in
+B137,Aurora Inn,Quinn Moore,12/17/2024,12/22/2024,Deluxe,2,Czech Republic,$25.80 ,Paid,Website
+B138,Cityscape Hotel,Rachel White,12/18/2024,12/20/2024,Suite,3,Egypt,$24.96 ,Unpaid,App
+B139,Ocean View Resort,Steven Hall,12/19/2024,12/23/2024,Standard,1,Denmark,$56 ,Paid,Travel Agency
+B140,Skyline Stay,Tina Allen,12/20/2024,12/25/2024,Deluxe,2,Lebanon,$1.98 ,Paid,Walk-in
+B141,Palm Tree Inn,Umar Bennett,12/21/2024,12/26/2024,Suite,3,Croatia,$525 ,Unpaid,Website
+B142,Mountain Lodge,Victoria Cox,12/22/2024,12/27/2024,Standard,1,Slovakia,$56 ,Paid,App
+B143,Global Grand Hotel,Will Davis,12/23/2024,12/28/2024,Deluxe,2,USA,$750 ,Paid,Travel Agency
+B144,Sunset Bay Resort,Xander Evans,12/24/2024,12/29/2024,Suite,4,UK,"$1,375 ",Unpaid,Walk-in
+B145,Riverfront Suites,Yara Foster,12/25/2024,12/30/2024,Standard,1,Canada,$375 ,Paid,Website
+B146,Aurora Inn,Zane Grant,12/26/2024,12/31/2024,Deluxe,2,India,$7.20 ,Paid,App
+B147,Cityscape Hotel,Aaron Hill,12/27/2024,12/30/2024,Suite,3,Japan,$153 ,Paid,Travel Agency
+B148,Ocean View Resort,Bella James,12/28/2024,12/31/2024,Standard,1,Germany,$440 ,Unpaid,Walk-in
+B149,Skyline Stay,Carl Kelly,12/29/2024,12/31/2024,Deluxe,2,France,$440 ,Paid,Website
+B150,Palm Tree Inn,Diana Lewis,12/30/2024,12/31/2024,Suite,4,China,$280 ,Paid,App
+B151,Mountain Lodge,Anna Brooks,1/10/2024,1/13/2024,Standard,1,USA,$300 ,Paid,Website
+B152,Palm Tree Inn,John Carter,2/15/2024,2/18/2024,Deluxe,2,UK,$450 ,Unpaid,App
+B153,Skyline Stay,Emma Davis,3/5/2024,3/9/2024,Suite,3,Canada,$900 ,Paid,Travel Agency
+B154,Global Grand Hotel,Luke Evans,4/12/2024,4/14/2024,Standard,1,India,$12 ,Paid,Walk-in
+B155,Sunset Bay Resort,Sophia Green,5/20/2024,5/25/2024,Deluxe,2,Japan,$425 ,Paid,Website
+B156,Riverfront Suites,Michael Harris,6/1/2024,6/4/2024,Suite,3,Germany,$600 ,Unpaid,App
+B157,Aurora Inn,Olivia Johnson,7/7/2024,7/12/2024,Standard,1,France,$500 ,Paid,Travel Agency
+B158,Cityscape Hotel,William King,8/10/2024,8/15/2024,Deluxe,2,China,$700 ,Paid,Walk-in
+B159,Ocean View Resort,Grace Lee,9/14/2024,9/17/2024,Suite,4,Mexico,$450 ,Unpaid,Website
+B160,Mountain Lodge,James Miller,10/18/2024,10/22/2024,Standard,1,Australia,$520 ,Paid,App
+B161,Palm Tree Inn,Chloe Nelson,11/3/2024,11/6/2024,Deluxe,2,Brazil,$360 ,Paid,Travel Agency
+B162,Skyline Stay,Ethan Perez,12/20/2024,12/24/2024,Suite,3,South Korea,$750 ,Unpaid,Walk-in
+B163,Global Grand Hotel,Amelia Reed,1/25/2024,1/28/2024,Standard,1,Italy,$280 ,Paid,Website
+B164,Sunset Bay Resort,Noah Scott,2/14/2024,2/18/2024,Deluxe,2,Pakistan,$40 ,Paid,App
+B165,Riverfront Suites,Emily Turner,3/22/2024,3/26/2024,Suite,4,Kenya,$90 ,Unpaid,Travel Agency
+B166,Aurora Inn,Oliver White,4/9/2024,4/13/2024,Standard,1,Poland,$180 ,Paid,Walk-in
+B167,Cityscape Hotel,Sophia Young,5/16/2024,5/20/2024,Deluxe,2,Czech Republic,$90 ,Paid,Website
+B168,Ocean View Resort,Benjamin Adams,6/8/2024,6/12/2024,Suite,3,Egypt,$100 ,Unpaid,App
+B169,Mountain Lodge,Isabella Baker,7/19/2024,7/23/2024,Standard,1,Denmark,$220 ,Paid,Travel Agency
+B170,Palm Tree Inn,Alexander Collins,8/21/2024,8/25/2024,Deluxe,2,Lebanon,$15 ,Paid,Walk-in
+B171,Skyline Stay,Mia Diaz,9/10/2024,9/14/2024,Suite,3,Croatia,$525 ,Unpaid,Website
+B172,Global Grand Hotel,Elijah Flores,10/15/2024,10/19/2024,Standard,1,Slovakia,$110 ,Paid,App
+B173,Sunset Bay Resort,Sophia Gonzalez,11/22/2024,11/26/2024,Deluxe,2,USA,$600 ,Paid,Travel Agency
+B174,Riverfront Suites,Jackson Hill,12/5/2024,12/9/2024,Suite,4,UK,"$1,375 ",Unpaid,Walk-in
+B175,Aurora Inn,Abigail Johnson,1/13/2024,1/17/2024,Standard,1,Canada,$375 ,Paid,Website
+B176,Cityscape Hotel,Liam Lewis,2/28/2024,3/3/2024,Deluxe,2,India,$18 ,Paid,App
+B177,Ocean View Resort,Charlotte Martinez,3/19/2024,3/22/2024,Suite,3,Japan,$153 ,Paid,Travel Agency
+B178,Mountain Lodge,Benjamin Moore,4/24/2024,4/28/2024,Standard,1,Germany,$440 ,Unpaid,Walk-in
+B179,Palm Tree Inn,Evelyn Nelson,5/30/2024,6/3/2024,Deluxe,2,France,$660 ,Paid,Website
+B180,Skyline Stay,Jacob Parker,6/16/2024,6/20/2024,Suite,4,China,$560 ,Paid,App
+B181,Ocean View Resort,Emily Carter,11/10/2023,11/14/2023,Standard,1,USA,$400 ,Paid,Website
+B182,Skyline Stay,Michael Brown,12/5/2023,12/9/2023,Deluxe,2,UK,$600 ,Unpaid,App
+B183,Palm Tree Inn,Sophia Davis,1/15/2024,1/18/2024,Suite,3,Canada,$810 ,Paid,Travel Agency
+B184,Mountain Lodge,Noah Wilson,2/10/2024,2/13/2024,Standard,1,India,$5.40 ,Paid,Walk-in
+B185,Global Grand Hotel,Olivia Martinez,3/7/2024,3/11/2024,Deluxe,2,Japan,$68 ,Paid,Website
+B186,Sunset Bay Resort,William Thomas,10/20/2023,10/24/2023,Suite,3,Germany,$720 ,Unpaid,App
+B187,Riverfront Suites,Isabella Taylor,4/12/2024,4/16/2024,Standard,1,France,$480 ,Paid,Travel Agency
+B188,Aurora Inn,James Anderson,5/8/2024,5/12/2024,Deluxe,2,China,$560 ,Paid,Walk-in
+B189,Cityscape Hotel,Amelia Jackson,9/14/2023,9/18/2023,Suite,4,Mexico,$464 ,Unpaid,Website
+B190,Ocean View Resort,Benjamin White,8/15/2023,8/18/2023,Standard,1,Australia,$390 ,Paid,App
+B191,Skyline Stay,Charlotte Harris,6/1/2024,6/5/2024,Deluxe,2,Brazil,$320 ,Paid,Travel Agency
+B192,Palm Tree Inn,Jacob Martin,7/22/2023,7/26/2023,Suite,3,South Korea,"$1,125 ",Unpaid,Walk-in
+B193,Mountain Lodge,Evelyn Thompson,7/13/2024,7/16/2024,Standard,1,Italy,$330 ,Paid,Website
+B194,Global Grand Hotel,Mason Garcia,6/5/2023,6/9/2023,Deluxe,2,Pakistan,$4.80 ,Paid,App
+B195,Sunset Bay Resort,Abigail Martinez,8/20/2024,8/24/2024,Suite,4,Kenya,$33.60 ,Unpaid,Travel Agency
+B196,Riverfront Suites,Logan Robinson,5/18/2023,5/22/2023,Standard,1,Poland,$120 ,Paid,Walk-in
+B197,Aurora Inn,Sofia Clark,4/10/2023,4/14/2023,Deluxe,2,Czech Republic,$25.80 ,Paid,Website
+B198,Cityscape Hotel,Ethan Rodriguez,9/11/2024,9/15/2024,Suite,3,Egypt,$37.44 ,Unpaid,App
+B199,Ocean View Resort,Mia Lewis,3/16/2023,3/20/2023,Standard,1,Denmark,$56 ,Paid,Travel Agency
+B200,Skyline Stay,Alexander Lee,2/23/2023,2/27/2023,Deluxe,2,Lebanon,$1.98 ,Paid,Walk-in
+B201,Palm Tree Inn,Emma Walker,10/5/2024,10/9/2024,Suite,3,Croatia,$525 ,Unpaid,Website
+B202,Mountain Lodge,Daniel Hall,1/12/2023,1/16/2023,Standard,1,Slovakia,$56 ,Paid,App
+B203,Global Grand Hotel,Grace Allen,11/20/2024,11/24/2024,Deluxe,2,USA,$750 ,Paid,Travel Agency
+B204,Sunset Bay Resort,Oliver Young,12/14/2023,12/18/2023,Suite,4,UK,"$1,375 ",Unpaid,Walk-in
+B205,Riverfront Suites,Chloe Hernandez,11/25/2023,11/29/2023,Standard,1,Canada,$375 ,Paid,Website
+B206,Aurora Inn,Jack King,1/15/2024,1/19/2024,Deluxe,2,India,$7.20 ,Paid,App
+B207,Cityscape Hotel,Samantha Wright,2/10/2023,2/14/2023,Suite,3,Japan,$153 ,Paid,Travel Agency
+B208,Ocean View Resort,Leo Lopez,3/17/2024,3/21/2024,Standard,1,Germany,$440 ,Unpaid,Walk-in
+B209,Skyline Stay,Harper Hill,4/22/2023,4/26/2023,Deluxe,2,France,$660 ,Paid,Website
+B210,Palm Tree Inn,Joseph Scott,5/19/2024,5/23/2024,Suite,4,China,$560 ,Paid,App
+B211,Mountain Lodge,Zoey Green,6/30/2023,7/4/2023,Standard,1,Mexico,$116 ,Unpaid,Travel Agency
+B212,Global Grand Hotel,Liam Baker,7/15/2023,7/19/2023,Deluxe,2,Australia,$520 ,Paid,Walk-in
+B213,Sunset Bay Resort,Nora Adams,8/2/2024,8/6/2024,Suite,3,Brazil,$360 ,Paid,Website
+B214,Riverfront Suites,Jason Nelson,9/10/2023,9/14/2023,Standard,1,South Korea,$375 ,Unpaid,App
+B215,Aurora Inn,Avery Carter,10/22/2024,10/26/2024,Deluxe,2,Italy,$330 ,Paid,Travel Agency
+B216,Cityscape Hotel,Scarlett Mitchell,11/7/2023,11/11/2023,Suite,4,Pakistan,$3.48 ,Paid,Walk-in
+B217,Ocean View Resort,Caleb Perez,12/4/2024,12/8/2024,Standard,1,Kenya,$30.24 ,Unpaid,Website
+B218,Skyline Stay,Aria Roberts,1/19/2023,1/23/2023,Deluxe,2,Poland,$120 ,Paid,App
+B219,Palm Tree Inn,Henry Turner,2/25/2024,2/29/2024,Suite,3,Czech Republic,$25.80 ,Paid,Travel Agency
+B220,Mountain Lodge,Ella Phillips,3/21/2023,3/25/2023,Standard,1,Egypt,$24.96 ,Unpaid,Walk-in
+B261,Ocean View Resort,Anna Mitchell,3/12/2020,3/16/2020,Standard,1,USA,$310 ,Paid,Website
+B262,Skyline Stay,John Carter,6/22/2021,6/26/2021,Deluxe,2,UK,$590 ,Unpaid,App
+B263,Palm Tree Inn,Emma Davis,7/15/2022,7/19/2022,Suite,3,Canada,$880 ,Paid,Travel Agency
+B264,Mountain Lodge,Noah Wilson,5/8/2023,5/12/2023,Standard,1,India,$6 ,Paid,Walk-in
+B265,Global Grand Hotel,Olivia Martinez,4/7/2024,4/11/2024,Deluxe,2,Japan,$68 ,Paid,Website
+B266,Sunset Bay Resort,William Thomas,11/10/2020,11/14/2020,Suite,3,Germany,$700 ,Unpaid,App
+B267,Riverfront Suites,Isabella Taylor,8/20/2021,8/24/2021,Standard,1,France,$490 ,Paid,Travel Agency
+B268,Aurora Inn,James Anderson,12/15/2022,12/19/2022,Deluxe,2,China,$600 ,Paid,Walk-in
+B269,Cityscape Hotel,Amelia Jackson,9/14/2023,9/18/2023,Suite,4,Mexico,$460 ,Unpaid,Website
+B270,Ocean View Resort,Benjamin White,10/21/2024,10/25/2024,Standard,1,Australia,$430 ,Paid,App
+B271,Skyline Stay,Charlotte Harris,7/8/2020,7/12/2020,Deluxe,2,Brazil,$350 ,Paid,Travel Agency
+B272,Palm Tree Inn,Ethan Nelson,3/15/2021,3/19/2021,Suite,3,South Korea,"$1,125 ",Unpaid,Walk-in
+B273,Mountain Lodge,Olivia Parker,1/24/2022,1/28/2022,Standard,1,Italy,$300 ,Paid,Website
+B274,Global Grand Hotel,Noah Quinn,2/7/2023,2/11/2023,Deluxe,2,Pakistan,$5.50 ,Paid,App
+B275,Sunset Bay Resort,Isabella Rivera,3/15/2024,3/19/2024,Suite,4,Kenya,$33.60 ,Unpaid,Travel Agency
+B276,Riverfront Suites,James Sanders,4/23/2020,4/27/2020,Standard,1,Poland,$130 ,Paid,Walk-in
+B277,Aurora Inn,Sophia Turner,5/29/2021,6/2/2021,Deluxe,2,Czech Republic,$26 ,Paid,Website
+B278,Cityscape Hotel,Michael Walker,6/16/2022,6/20/2022,Suite,3,Egypt,$40 ,Unpaid,App
+B279,Ocean View Resort,Emma Young,7/18/2023,7/22/2023,Standard,1,Denmark,$58 ,Paid,Travel Agency
+B280,Skyline Stay,William Adams,8/5/2024,8/9/2024,Deluxe,2,Lebanon,$2 ,Paid,Walk-in
+B281,Palm Tree Inn,Charlotte Brooks,9/11/2020,9/15/2020,Suite,3,Croatia,$540 ,Unpaid,Website
+B282,Mountain Lodge,Liam Campbell,10/3/2021,10/7/2021,Standard,1,Slovakia,$60 ,Paid,App
+B283,Global Grand Hotel,Mia Evans,11/22/2022,11/26/2022,Deluxe,2,USA,$790 ,Paid,Travel Agency
+B284,Sunset Bay Resort,Jacob Foster,12/8/2023,12/12/2023,Suite,4,UK,"$1,400 ",Unpaid,Walk-in
+B285,Riverfront Suites,Amelia Garcia,1/14/2024,1/18/2024,Standard,1,Canada,$380 ,Paid,Website
+B286,Aurora Inn,Mason Harris,2/26/2020,3/1/2020,Deluxe,2,India,$8 ,Paid,App
+B287,Cityscape Hotel,Olivia Jackson,3/20/2021,3/24/2021,Suite,3,Japan,$160 ,Paid,Travel Agency
+B288,Ocean View Resort,Elijah King,4/10/2022,4/14/2022,Standard,1,Germany,$460 ,Unpaid,Walk-in
+B289,Skyline Stay,Sophia Lewis,5/18/2023,5/22/2023,Deluxe,2,France,$670 ,Paid,Website
+B290,Palm Tree Inn,William Martinez,6/30/2024,7/4/2024,Suite,4,China,$580 ,Paid,App
+B291,Mountain Lodge,Emily Nelson,7/25/2020,7/29/2020,Standard,1,Mexico,$120 ,Unpaid,Travel Agency
+B292,Global Grand Hotel,James Parker,8/15/2021,8/19/2021,Deluxe,2,Australia,$540 ,Paid,Walk-in
+B293,Sunset Bay Resort,Sophia Roberts,9/27/2022,10/1/2022,Suite,3,Brazil,$380 ,Paid,Website
+B294,Riverfront Suites,Daniel Scott,10/12/2023,10/16/2023,Standard,1,South Korea,$410 ,Unpaid,App
+B295,Aurora Inn,Grace Turner,11/5/2024,11/9/2024,Deluxe,2,Italy,$340 ,Paid,Travel Agency
+B296,Cityscape Hotel,Oliver Wilson,12/20/2020,12/24/2020,Suite,4,Pakistan,$4 ,Paid,Walk-in
+B297,Ocean View Resort,Isabella Young,1/17/2021,1/21/2021,Standard,1,Kenya,$32 ,Unpaid,Website
+B298,Skyline Stay,Mason Adams,2/14/2022,2/18/2022,Deluxe,2,Poland,$130 ,Paid,App
+B299,Palm Tree Inn,Amelia Brooks,3/22/2023,3/26/2023,Suite,3,Czech Republic,$26 ,Paid,Travel Agency
+B300,Mountain Lodge,Benjamin Carter,4/28/2024,5/2/2024,Standard,1,Egypt,$28 ,Unpaid,Walk-in
+B301,Global Grand Hotel,Emily Rogers,6/15/2020,6/19/2020,Deluxe,2,USA,$800 ,Paid,Website
+B302,Sunset Bay Resort,John Lee,7/20/2021,7/24/2021,Suite,4,UK,"$1,450 ",Unpaid,App
+B303,Riverfront Suites,Anna Kim,8/11/2022,8/15/2022,Standard,1,Canada,$390 ,Paid,Travel Agency
+B304,Aurora Inn,Michael Brown,9/7/2023,9/11/2023,Deluxe,2,India,$9 ,Paid,Walk-in
+B305,Cityscape Hotel,Sarah Clark,10/29/2024,11/2/2024,Suite,3,Japan,$170 ,Unpaid,Website
+B511,Hotel Golden Horizon,Ethan Simmons,2/10/2021,2/14/2021,Deluxe,2,Canada,$480 ,Paid,Website
+B512,Hotel Ocean Breeze,Ava Bryant,6/5/2023,6/9/2023,Suite,4,UK,$750 ,Paid,App
+B513,Hotel Crystal Meadow,Daniel Walker,1/18/2024,1/22/2024,Standard,1,Germany,$220 ,Unpaid,Walk-in
+B514,Hotel Sunset Retreat,Lily Griffin,7/11/2022,7/15/2022,Suite,3,Australia,$670 ,Paid,Travel Agency
+B515,Hotel Velvet Canyon,Matthew Ross,9/22/2020,9/26/2020,Deluxe,2,India,$190 ,Paid,Website
+B516,Hotel Tranquil Hills,Ruby Perry,4/10/2024,4/14/2024,Suite,3,Brazil,$810 ,Paid,App
+B517,Hotel Blue Lagoon,Jason Kelly,11/2/2023,11/6/2023,Standard,1,France,$310 ,Unpaid,Website
+B518,Hotel Amber Springs,Hannah Rivera,3/15/2022,3/19/2022,Deluxe,2,Japan,$510 ,Paid,Travel Agency
+B519,Hotel Frosty Pines,Elijah Hughes,8/28/2021,9/1/2021,Suite,4,Italy,$920 ,Paid,App
+B520,Hotel Starry Cove,Sophia Tate,12/5/2020,12/9/2020,Standard,1,South Korea,$395 ,Unpaid,Walk-in
+B521,Hotel Emerald Bay,Olivia Martin,9/12/2023,9/16/2023,Deluxe,2,USA,$560 ,Paid,Website
+B522,Hotel Sapphire Sands,Noah Turner,12/1/2021,12/5/2021,Suite,3,Australia,$720 ,Paid,App
+B523,Hotel Crystal Waters,Mia Cooper,2/20/2024,2/24/2024,Standard,1,France,$230 ,Unpaid,Walk-in
+B524,Hotel Desert Rose,Liam Parker,5/14/2022,5/18/2022,Deluxe,2,India,$185 ,Paid,Travel Agency
+B525,Hotel Golden Reef,Emma Evans,11/10/2020,11/14/2020,Suite,4,Brazil,$890 ,Paid,Website
+B526,Hotel Ocean Pearl,James Scott,7/7/2023,7/11/2023,Standard,1,UK,$320 ,Unpaid,App
+B527,Hotel Autumn Leaves,Isabella Mitchell,10/3/2022,10/7/2022,Deluxe,2,Germany,$460 ,Paid,Travel Agency
+B528,Hotel Moonlit Bay,Benjamin Hughes,4/25/2021,4/29/2021,Suite,3,Canada,$780 ,Paid,Website
+B529,Hotel Coral Reef,Charlotte Baker,3/15/2024,3/19/2024,Standard,1,Japan,$290 ,Unpaid,Walk-in
+B530,Hotel Twilight Peak,Michael Ward,8/30/2020,9/3/2020,Deluxe,2,Italy,$410 ,Paid,App
+B531,Hotel Crystal Cove,Amelia Johnson,5/11/2023,5/15/2023,Suite,3,USA,$780 ,Paid,Website
+B532,Hotel Silver Sands,Ethan Walker,9/20/2022,9/24/2022,Deluxe,2,Australia,$520 ,Paid,App
+B533,Hotel Ocean Pearl,Sophia Thompson,11/5/2021,11/9/2021,Standard,1,France,$290 ,Unpaid,Walk-in
+B534,Hotel Golden Mirage,Luke Martinez,1/10/2024,1/14/2024,Suite,4,India,$930 ,Paid,Travel Agency
+B535,Hotel Blue Horizon,Madison Lewis,7/23/2020,7/27/2020,Deluxe,2,Brazil,$440 ,Paid,Website
+B536,Hotel Sunset Ridge,Alexander Young,3/12/2023,3/16/2023,Standard,1,UK,$300 ,Unpaid,App
+B537,Hotel Emerald Bay,Isabella King,12/1/2022,12/5/2022,Suite,3,Germany,$840 ,Paid,Travel Agency
+B538,Hotel Coral Sands,Benjamin Scott,6/17/2021,6/21/2021,Deluxe,2,Canada,$510 ,Paid,Website
+B539,Hotel Moonlight Bay,Olivia Adams,2/7/2024,2/11/2024,Standard,1,Japan,$320 ,Unpaid,Walk-in
+B540,Hotel Crystal Springs,William Baker,10/30/2020,11/3/2020,Suite,4,Italy,$920 ,Paid,App
+B541,Hotel Ocean Breeze,Lily Carter,8/15/2023,8/19/2023,Deluxe,2,South Korea,$460 ,Paid,Website
+B542,Hotel Amber Waves,Daniel Mitchell,4/21/2022,4/25/2022,Standard,1,USA,$280 ,Unpaid,App
+B543,Hotel Silver Lake,Sophia Evans,9/10/2021,9/14/2021,Suite,3,Australia,$800 ,Paid,Travel Agency
+B544,Hotel Golden Sands,Matthew Harris,3/20/2024,3/24/2024,Deluxe,2,France,$470 ,Paid,Website
+B545,Hotel Twilight Bay,Emma Nelson,6/5/2020,6/9/2020,Standard,1,India,$210 ,Unpaid,Walk-in
+B546,Hotel Blue Lagoon,Noah Perez,7/28/2023,8/1/2023,Suite,4,Brazil,$900 ,Paid,App
+B547,Hotel Velvet Cove,Mia Roberts,11/16/2022,11/20/2022,Deluxe,2,UK,$430 ,Paid,Website
+B548,Hotel Crystal Bay,James Turner,3/22/2021,3/26/2021,Standard,1,Germany,$270 ,Unpaid,Walk-in
+B549,Hotel Ocean View,Charlotte White,1/5/2024,1/9/2024,Suite,3,Canada,$820 ,Paid,Travel Agency
+B550,Hotel Sunset Beach,Michael Thomas,9/14/2020,9/18/2020,Deluxe,2,Japan,$450 ,Paid,App
+B551,Hotel Ocean Crest,Ella Morgan,4/2/2023,4/6/2023,Deluxe,2,USA,$540 ,Paid,Website
+B552,Hotel Sapphire Bay,Jack Wilson,10/15/2022,10/19/2022,Suite,3,Australia,$780 ,Paid,App
+B553,Hotel Crystal Lagoon,Grace Hall,12/20/2021,12/24/2021,Standard,1,France,$260 ,Unpaid,Walk-in
+B554,Hotel Golden Sands,Liam King,2/11/2024,2/15/2024,Deluxe,2,India,$430 ,Paid,Travel Agency
+B555,Hotel Blue Horizon,Madison Baker,6/28/2020,7/2/2020,Suite,4,Brazil,$890 ,Paid,Website
+B556,Hotel Sunset Bay,Oliver Scott,8/10/2023,8/14/2023,Standard,1,UK,$310 ,Unpaid,App
+B557,Hotel Emerald Isle,Isabella Collins,11/5/2022,11/9/2022,Deluxe,2,Germany,$490 ,Paid,Travel Agency
+B558,Hotel Coral Cove,Benjamin Reed,7/19/2021,7/23/2021,Suite,3,Canada,$760 ,Paid,Website
+B559,Hotel Moonlit Shores,Amelia Bell,3/12/2024,3/16/2024,Standard,1,Japan,$300 ,Unpaid,Walk-in
+B560,Hotel Crystal Waters,Elijah Gray,11/25/2020,11/29/2020,Deluxe,2,Italy,$420 ,Paid,App
+B561,Hotel Ocean Breeze,Lily Brooks,5/18/2023,5/22/2023,Suite,4,South Korea,$870 ,Paid,Website
+B562,Hotel Amber Sands,Daniel Price,4/29/2022,5/3/2022,Standard,1,USA,$290 ,Unpaid,App
+B563,Hotel Silver Shores,Sophia Foster,9/14/2021,9/18/2021,Deluxe,2,Australia,$450 ,Paid,Travel Agency
+B564,Hotel Golden Reef,Matthew Russell,3/25/2024,3/29/2024,Suite,3,France,$810 ,Paid,Website
+B565,Hotel Twilight Cove,Emma Bryant,7/10/2020,7/14/2020,Standard,1,India,$220 ,Unpaid,Walk-in
+B566,Hotel Blue Lagoon,Noah Green,8/30/2023,9/3/2023,Deluxe,2,Brazil,$460 ,Paid,App
+B567,Hotel Velvet Bay,Mia Hughes,12/15/2022,12/19/2022,Suite,4,UK,$900 ,Paid,Website
+B568,Hotel Crystal Peak,James Kelly,3/27/2021,3/31/2021,Standard,1,Germany,$280 ,Unpaid,Walk-in
+B569,Hotel Ocean View,Charlotte Ward,1/13/2024,1/17/2024,Deluxe,2,Canada,$530 ,Paid,Travel Agency
+B570,Hotel Sunset Ridge,Michael Cox,9/20/2020,9/24/2020,Suite,3,Japan,$850 ,Paid,App
+B571,Hotel Coral Sands,Olivia Gray,4/27/2023,5/1/2023,Standard,1,USA,$270 ,Unpaid,Website
+B572,Hotel Sapphire Cove,Jacob Stewart,11/11/2022,11/15/2022,Deluxe,2,Australia,$470 ,Paid,App
+B573,Hotel Crystal Bay,Emily Jenkins,7/4/2021,7/8/2021,Suite,4,France,$910 ,Paid,Travel Agency
+B574,Hotel Ocean Breeze,Daniel Adams,3/2/2024,3/6/2024,Standard,1,India,$300 ,Unpaid,Website
+B575,Hotel Golden Sands,Isabella Murphy,6/16/2020,6/20/2020,Deluxe,2,Brazil,$430 ,Paid,Walk-in
+B576,Hotel Twilight Bay,William Hughes,7/23/2023,7/27/2023,Suite,3,UK,$860 ,Paid,App
+B577,Hotel Blue Horizon,Sophia Diaz,10/29/2022,11/2/2022,Standard,1,Germany,$310 ,Unpaid,Website
+B578,Hotel Amber Waves,James Parker,12/8/2021,12/12/2021,Deluxe,2,Canada,$470 ,Paid,Travel Agency
+B579,Hotel Silver Lake,Emma Cooper,2/18/2024,2/22/2024,Suite,4,Japan,$940 ,Paid,Website
+B580,Hotel Ocean Pearl,Michael Flores,8/5/2020,8/9/2020,Standard,1,Italy,$290 ,Unpaid,App
+B581,Hotel Azure Bay,Luna Stevens,3/15/2023,3/19/2023,Suite,3,USA,$820 ,Paid,Website
+B582,Hotel Ocean Pearl,Elijah Howard,7/1/2022,7/5/2022,Deluxe,2,Australia,$480 ,Paid,App
+B583,Hotel Crystal Sands,Mia Turner,11/10/2021,11/14/2021,Standard,1,France,$250 ,Unpaid,Walk-in
+B584,Hotel Golden Dunes,Liam Campbell,1/20/2024,1/24/2024,Suite,4,India,$970 ,Paid,Travel Agency
+B585,Hotel Blue Horizon,Emma Edwards,6/30/2020,7/4/2020,Deluxe,2,Brazil,$460 ,Paid,Website
+B586,Hotel Sunset Lagoon,Oliver Murphy,8/18/2023,8/22/2023,Standard,1,UK,$310 ,Unpaid,App
+B587,Hotel Emerald Coast,Isabella Peterson,11/11/2022,11/15/2022,Deluxe,2,Germany,$520 ,Paid,Travel Agency
+B588,Hotel Coral Bay,Benjamin Ross,7/25/2021,7/29/2021,Suite,3,Canada,$780 ,Paid,Website
+B589,Hotel Moonlight Cove,Amelia Foster,3/22/2024,3/26/2024,Standard,1,Japan,$300 ,Unpaid,Walk-in
+B590,Hotel Crystal Reef,Elijah Martinez,11/30/2020,12/4/2020,Deluxe,2,Italy,$430 ,Paid,App
+B591,Hotel Ocean Breeze,Lily Parker,5/20/2023,5/24/2023,Suite,4,South Korea,$880 ,Paid,Website
+B592,Hotel Amber Sands,Daniel Sanders,4/30/2022,5/4/2022,Standard,1,USA,$290 ,Unpaid,App
+B593,Hotel Silver Shore,Sophia Kelly,9/18/2021,9/22/2021,Deluxe,2,Australia,$460 ,Paid,Travel Agency
+B594,Hotel Golden Reef,Matthew Sanders,3/28/2024,4/1/2024,Suite,3,France,$830 ,Paid,Website
+B595,Hotel Twilight Cove,Emma Rogers,7/14/2020,7/18/2020,Standard,1,India,$220 ,Unpaid,Walk-in
+B596,Hotel Blue Lagoon,Noah Bryant,9/2/2023,9/6/2023,Deluxe,2,Brazil,$470 ,Paid,App
+B597,Hotel Velvet Bay,Mia Jenkins,12/18/2022,12/22/2022,Suite,4,UK,$920 ,Paid,Website
+B598,Hotel Crystal Peak,James Russell,4/1/2021,4/5/2021,Standard,1,Germany,$290 ,Unpaid,Walk-in
+B599,Hotel Ocean View,Charlotte Foster,1/15/2024,1/19/2024,Deluxe,2,Canada,$540 ,Paid,Travel Agency
+B600,Hotel Sunset Ridge,Michael Howard,9/22/2020,9/26/2020,Suite,3,Japan,$860 ,Paid,App
+B601,Hotel Coral Sands,Olivia Edwards,5/1/2023,5/5/2023,Standard,1,USA,$280 ,Unpaid,Website
+B602,Hotel Sapphire Cove,Jacob Murphy,11/13/2022,11/17/2022,Deluxe,2,Australia,$480 ,Paid,App
+B603,Hotel Crystal Bay,Emily Gray,7/6/2021,7/10/2021,Suite,4,France,$920 ,Paid,Travel Agency
+B604,Hotel Ocean Breeze,Daniel Sanders,3/4/2024,3/8/2024,Standard,1,India,$310 ,Paid,App
+B621,Hotel Ocean Breeze,Lucas Walker,1/10/2023,1/14/2023,Deluxe,2,USA,$510 ,Paid,Website
+B622,Hotel Sapphire Sands,Emily Roberts,6/20/2022,6/24/2022,Suite,3,Australia,$780 ,Paid,App
+B623,Hotel Crystal Bay,James Johnson,11/5/2021,11/9/2021,Standard,1,France,$260 ,Unpaid,Walk-in
+B624,Hotel Golden Horizon,Olivia Davis,2/12/2024,2/16/2024,Deluxe,2,India,$430 ,Paid,Travel Agency
+B625,Hotel Blue Lagoon,Ethan Martinez,5/22/2020,5/26/2020,Suite,4,Brazil,$900 ,Paid,Website
+B626,Hotel Sunset Ridge,Sophia Brown,8/5/2023,8/9/2023,Standard,1,UK,$320 ,Unpaid,App
+B627,Hotel Emerald Coast,Mason Wilson,11/15/2022,11/19/2022,Deluxe,2,Germany,$480 ,Paid,Travel Agency
+B628,Hotel Coral Sands,Isabella Moore,7/20/2021,7/24/2021,Suite,3,Canada,$790 ,Paid,Website
+B629,Hotel Moonlit Bay,Jacob Taylor,3/10/2024,3/14/2024,Standard,1,Japan,$300 ,Unpaid,Walk-in
+B630,Hotel Crystal Springs,Mia Anderson,10/25/2020,10/29/2020,Deluxe,2,Italy,$430 ,Paid,App
+B631,Hotel Ocean View,Alexander Thomas,5/18/2023,5/22/2023,Suite,4,South Korea,$880 ,Paid,Website
+B632,Hotel Amber Waves,Emily Jackson,4/29/2022,5/3/2022,Standard,1,USA,$290 ,Unpaid,App
+B633,Hotel Silver Lake,Benjamin White,9/14/2021,9/18/2021,Deluxe,2,Australia,$460 ,Paid,Travel Agency
+B634,Hotel Golden Sands,Olivia Harris,3/25/2024,3/29/2024,Suite,3,France,$820 ,Paid,Website
+B635,Hotel Twilight Bay,Noah Martin,7/10/2020,7/14/2020,Standard,1,India,$210 ,Unpaid,Walk-in
+B636,Hotel Blue Horizon,Charlotte Thompson,8/30/2023,9/3/2023,Deluxe,2,Brazil,$470 ,Paid,App
+B637,Hotel Velvet Cove,Daniel Garcia,12/15/2022,12/19/2022,Suite,4,UK,$900 ,Paid,Website
+B638,Hotel Crystal Peak,Sophia Martinez,3/27/2021,3/31/2021,Standard,1,Germany,$280 ,Unpaid,Walk-in
+B639,Hotel Ocean Crest,Michael Robinson,1/13/2024,1/17/2024,Deluxe,2,Canada,$540 ,Paid,Travel Agency
+B640,Hotel Sunset Beach,Mia Clark,9/20/2020,9/24/2020,Suite,3,Japan,$850 ,Paid,App
+B641,Hotel Coral Bay,Jacob Rodriguez,4/27/2023,5/1/2023,Standard,1,USA,$270 ,Unpaid,Website
+B642,Hotel Sapphire Cove,Emily Lewis,11/11/2022,11/15/2022,Deluxe,2,Australia,$470 ,Paid,App
+B643,Hotel Crystal Lagoon,David Lee,7/4/2021,7/8/2021,Suite,4,France,$910 ,Paid,Travel Agency
+B644,Hotel Ocean Breeze,Emma Walker,3/2/2024,3/6/2024,Standard,1,India,$300 ,Unpaid,Website
+B645,Hotel Golden Reef,Olivia Hall,6/16/2020,6/20/2020,Deluxe,2,Brazil,$430 ,Paid,Walk-in
+B646,Hotel Twilight Cove,Liam Allen,7/23/2023,7/27/2023,Suite,3,UK,$860 ,Paid,App
+B647,Hotel Blue Lagoon,Amelia Young,10/29/2022,11/2/2022,Standard,1,Germany,$310 ,Unpaid,Website
+B648,Hotel Amber Sands,James Hernandez,12/8/2021,12/12/2021,Deluxe,2,Canada,$470 ,Paid,Travel Agency
+B649,Hotel Silver Shores,Sophia King,2/18/2024,2/22/2024,Suite,4,Japan,$940 ,Paid,Website
+B650,Hotel Ocean Pearl,Benjamin Wright,8/5/2020,8/9/2020,Standard,1,Italy,$290 ,Unpaid,App
+B651,Hotel Crystal Bay,Emily Scott,4/5/2023,4/9/2023,Deluxe,2,USA,$500 ,Paid,Website
+B652,Hotel Sapphire Sands,Lucas Green,10/20/2022,10/24/2022,Suite,3,Australia,$800 ,Paid,App
+B653,Hotel Golden Horizon,Madison Baker,12/15/2021,12/19/2021,Standard,1,France,$270 ,Unpaid,Walk-in
+B654,Hotel Blue Bay,Luke Adams,2/13/2024,2/17/2024,Deluxe,2,India,$460 ,Paid,Travel Agency
+B655,Hotel Sunset Cove,Ava Nelson,7/1/2020,7/5/2020,Suite,4,Brazil,$880 ,Paid,Website
+B656,Hotel Emerald Sands,Noah Carter,8/20/2023,8/24/2023,Standard,1,UK,$320 ,Unpaid,App
+B657,Hotel Coral Reef,Isabella Perez,11/13/2022,11/17/2022,Deluxe,2,Germany,$490 ,Paid,Travel Agency
+B658,Hotel Moonlight Bay,Benjamin Sanders,7/27/2021,7/31/2021,Suite,3,Canada,$770 ,Paid,Website
+B659,Hotel Crystal Shores,Amelia Cox,3/24/2024,3/28/2024,Standard,1,Japan,$310 ,Unpaid,Walk-in
+B660,Hotel Ocean View,Elijah Ross,12/1/2020,12/5/2020,Deluxe,2,Italy,$440 ,Paid,App
+B661,Hotel Ocean Pearl,Isabella Simmons,6/1/2023,6/5/2023,Suite,3,USA,$830 ,Paid,Website
+B662,Hotel Crystal Lagoon,Liam Bryant,5/10/2022,5/14/2022,Deluxe,2,Australia,$460 ,Paid,App
+B663,Hotel Sapphire Bay,Emma Hunter,9/20/2021,9/24/2021,Standard,1,France,$280 ,Unpaid,Walk-in
+B664,Hotel Golden Reef,Noah Campbell,3/15/2024,3/19/2024,Suite,4,India,$910 ,Paid,Travel Agency
+B665,Hotel Blue Horizon,Ava Kelly,7/22/2020,7/26/2020,Deluxe,2,Brazil,$470 ,Paid,Website
+B666,Hotel Sunset Cove,Jackson Reed,8/30/2023,9/3/2023,Standard,1,UK,$310 ,Unpaid,App
+B667,Hotel Emerald Sands,Sophia Martinez,12/5/2022,12/9/2022,Deluxe,2,Germany,$500 ,Paid,Travel Agency
+B668,Hotel Coral Bay,Benjamin Diaz,4/15/2021,4/19/2021,Suite,3,Canada,$800 ,Paid,Website
+B669,Hotel Moonlight Shores,Olivia Long,1/25/2024,1/29/2024,Standard,1,Japan,$320 ,Unpaid,Walk-in
+B670,Hotel Crystal Bay,Elijah Price,10/18/2020,10/22/2020,Deluxe,2,Italy,$440 ,Paid,App
+B671,Hotel Ocean Breeze,Lily Jenkins,5/10/2023,5/14/2023,Suite,4,South Korea,$890 ,Paid,Website
+B672,Hotel Amber Waves,Daniel Brooks,4/28/2022,5/2/2022,Standard,1,USA,$300 ,Unpaid,App
+B673,Hotel Silver Shores,Sophia Garcia,9/15/2021,9/19/2021,Deluxe,2,Australia,$470 ,Paid,Travel Agency
+B674,Hotel Golden Sands,Matthew Stewart,3/30/2024,4/3/2024,Suite,3,France,$840 ,Paid,Website
+B675,Hotel Twilight Bay,Emma Hughes,7/18/2020,7/22/2020,Standard,1,India,$230 ,Unpaid,Walk-in
+B676,Hotel Blue Lagoon,Noah Adams,9/8/2023,9/12/2023,Deluxe,2,Brazil,$480 ,Paid,App
+B677,Hotel Velvet Bay,Mia Russell,12/20/2022,12/24/2022,Suite,4,UK,$930 ,Paid,Website
+B678,Hotel Crystal Peak,James Kelly,4/3/2021,4/7/2021,Standard,1,Germany,$300 ,Unpaid,Walk-in
+B679,Hotel Ocean View,Charlotte Lewis,1/17/2024,1/21/2024,Deluxe,2,Canada,$560 ,Paid,Travel Agency
+B680,Hotel Sunset Ridge,Michael White,9/25/2020,9/29/2020,Suite,3,Japan,$870 ,Paid,App
+B681,Hotel Coral Sands,Olivia Clark,5/3/2023,5/7/2023,Standard,1,USA,$290 ,Unpaid,Website
+B682,Hotel Sapphire Cove,Jacob Hall,11/13/2022,11/17/2022,Deluxe,2,Australia,$490 ,Paid,App
+B683,Hotel Crystal Bay,Emily Lewis,7/6/2021,7/10/2021,Suite,4,France,$920 ,Paid,Travel Agency
+B684,Hotel Ocean Breeze,Daniel Scott,3/4/2024,3/8/2024,Standard,1,India,$320 ,Unpaid,Website
+B685,Hotel Golden Sands,Isabella Young,6/18/2020,6/22/2020,Deluxe,2,Brazil,$460 ,Paid,Walk-in
+B686,Hotel Twilight Bay,William King,7/25/2023,7/29/2023,Suite,3,UK,$880 ,Paid,App
+B687,Hotel Blue Horizon,Sophia Wright,11/2/2022,11/6/2022,Standard,1,Germany,$330 ,Unpaid,Website
+B688,Hotel Amber Waves,James Green,12/12/2021,12/16/2021,Deluxe,2,Canada,$490 ,Paid,Travel Agency
+B689,Hotel Silver Lake,Emma Adams,2/22/2024,2/26/2024,Suite,4,Japan,$970 ,Paid,Website
+B690,Hotel Ocean Pearl,Michael Nelson,8/9/2020,8/13/2020,Standard,1,Italy,$320 ,Unpaid,App
+B691,Hotel Crystal Harbor,Grace Carter,4/7/2023,4/11/2023,Deluxe,2,USA,$520 ,Paid,Website
+B692,Hotel Sapphire Lagoon,Lucas Morgan,10/22/2022,10/26/2022,Suite,3,Australia,$810 ,Paid,App
+B693,Hotel Golden Horizon,Madison Long,12/17/2021,12/21/2021,Standard,1,France,$280 ,Unpaid,Walk-in
+B694,Hotel Blue Bay,Luke Brooks,2/15/2024,2/19/2024,Deluxe,2,India,$470 ,Paid,Travel Agency
+B695,Hotel Sunset Cove,Ava Ross,7/3/2020,7/7/2020,Suite,4,Brazil,$890 ,Paid,Website
+B696,Hotel Emerald Sands,Noah Howard,8/22/2023,8/26/2023,Standard,1,UK,$330 ,Unpaid,App
+B697,Hotel Coral Bay,Isabella Wood,11/15/2022,11/19/2022,Deluxe,2,Germany,$500 ,Paid,Travel Agency
+B698,Hotel Moonlight Reef,Benjamin Ward,7/29/2021,8/2/2021,Suite,3,Canada,$780 ,Paid,Website
+B699,Hotel Crystal Shores,Amelia Turner,3/26/2024,3/30/2024,Standard,1,Japan,$320 ,Unpaid,Walk-in
+B700,Hotel Ocean Crest,Elijah Brooks,12/3/2020,12/7/2020,Deluxe,2,Italy,$450 ,Paid,App
+B701,Hotel Ocean Crest,Amelia Collins,2/10/2023,2/14/2023,Suite,3,USA,$840 ,Paid,Website
+B702,Hotel Sapphire Shore,Noah Mitchell,5/12/2022,5/16/2022,Deluxe,2,Australia,$470 ,Paid,App
+B703,Hotel Crystal Cove,Emma Bailey,9/22/2021,9/26/2021,Standard,1,France,$290 ,Unpaid,Walk-in
+B704,Hotel Golden Sands,Liam Roberts,3/18/2024,3/22/2024,Suite,4,India,$920 ,Paid,Travel Agency
+B705,Hotel Blue Lagoon,Sophia Wright,7/25/2020,7/29/2020,Deluxe,2,Brazil,$480 ,Paid,Website
+B706,Hotel Sunset Reef,Jackson Scott,9/1/2023,9/5/2023,Standard,1,UK,$320 ,Unpaid,App
+B707,Hotel Emerald Bay,Isabella Green,12/8/2022,12/12/2022,Deluxe,2,Germany,$510 ,Paid,Travel Agency
+B708,Hotel Coral Shores,Benjamin Adams,4/17/2021,4/21/2021,Suite,3,Canada,$810 ,Paid,Website
+B709,Hotel Moonlight Bay,Olivia Walker,1/27/2024,1/31/2024,Standard,1,Japan,$330 ,Unpaid,Walk-in
+B710,Hotel Crystal Reef,Elijah Collins,10/20/2020,10/24/2020,Deluxe,2,Italy,$450 ,Paid,App
+B711,Hotel Ocean Breeze,Lily Bennett,5/12/2023,5/16/2023,Suite,4,South Korea,$900 ,Paid,Website
+B712,Hotel Amber Cove,Daniel Morgan,5/1/2022,5/5/2022,Standard,1,USA,$310 ,Unpaid,App
+B713,Hotel Silver Sands,Sophia Fisher,9/17/2021,9/21/2021,Deluxe,2,Australia,$480 ,Paid,Travel Agency
+B714,Hotel Golden Bay,Matthew Diaz,4/2/2024,4/6/2024,Suite,3,France,$850 ,Paid,Website
+B715,Hotel Twilight Shores,Emma Hughes,7/20/2020,7/24/2020,Standard,1,India,$240 ,Unpaid,Walk-in
+B716,Hotel Blue Horizon,Noah Carter,9/10/2023,9/14/2023,Deluxe,2,Brazil,$490 ,Paid,App
+B717,Hotel Velvet Lagoon,Mia Perez,12/22/2022,12/26/2022,Suite,4,UK,$940 ,Paid,Website
+B718,Hotel Crystal Peak,James Richardson,4/5/2021,4/9/2021,Standard,1,Germany,$310 ,Unpaid,Walk-in
+B719,Hotel Ocean View,Charlotte Foster,1/19/2024,1/23/2024,Deluxe,2,Canada,$570 ,Paid,Travel Agency
+B720,Hotel Sunset Ridge,Michael Stewart,9/27/2020,10/1/2020,Suite,3,Japan,$880 ,Paid,App
+B721,Hotel Coral Sands,Olivia Price,5/5/2023,5/9/2023,Standard,1,USA,$300 ,Unpaid,Website
+B722,Hotel Sapphire Cove,Jacob Bennett,11/15/2022,11/19/2022,Deluxe,2,Australia,$500 ,Paid,App
+B723,Hotel Crystal Bay,Emily Clark,7/8/2021,7/12/2021,Suite,4,France,$930 ,Paid,Travel Agency
+B724,Hotel Ocean Breeze,Daniel Evans,3/6/2024,3/10/2024,Standard,1,India,$330 ,Unpaid,Website
+B725,Hotel Golden Sands,Isabella Murphy,6/20/2020,6/24/2020,Deluxe,2,Brazil,$470 ,Paid,Walk-in
+B726,Hotel Twilight Bay,William Turner,7/27/2023,7/31/2023,Suite,3,UK,$890 ,Paid,App
+B727,Hotel Blue Lagoon,Sophia Morris,11/4/2022,11/8/2022,Standard,1,Germany,$340 ,Unpaid,Website
+B728,Hotel Amber Waves,James Cooper,12/14/2021,12/18/2021,Deluxe,2,Canada,$500 ,Paid,Travel Agency
+B729,Hotel Silver Lake,Emma Ward,2/24/2024,2/28/2024,Suite,4,Japan,$980 ,Paid,Website
+B730,Hotel Ocean Pearl,Michael Bailey,8/11/2020,8/15/2020,Standard,1,Italy,$330 ,Unpaid,App
+B731,Hotel Crystal Harbor,Grace Foster,4/9/2023,4/13/2023,Deluxe,2,USA,$530 ,Paid,Website
+B732,Hotel Sapphire Lagoon,Lucas Rivera,10/24/2022,10/28/2022,Suite,3,Australia,$820 ,Paid,App
+B733,Hotel Golden Horizon,Madison Ramirez,12/19/2021,12/23/2021,Standard,1,France,$290 ,Unpaid,Walk-in
+B734,Hotel Blue Bay,Luke Sanchez,2/17/2024,2/21/2024,Deluxe,2,India,$480 ,Paid,Travel Agency
+B735,Hotel Sunset Cove,Ava Bell,7/5/2020,7/9/2020,Suite,4,Brazil,$900 ,Paid,Website
+B736,Hotel Emerald Sands,Noah Morgan,8/24/2023,8/28/2023,Standard,1,UK,$340 ,Unpaid,App
+B737,Hotel Coral Reef,Isabella Hughes,11/17/2022,11/21/2022,Deluxe,2,Germany,$510 ,Paid,Travel Agency
+B738,Hotel Moonlight Bay,Benjamin Foster,7/31/2021,8/4/2021,Suite,3,Canada,$790 ,Paid,Website
+B739,Hotel Crystal Shores,Amelia Diaz,3/28/2024,4/1/2024,Standard,1,Japan,$330 ,Unpaid,Walk-in
+B740,Hotel Ocean Crest,Elijah Sanders,12/5/2020,12/9/2020,Deluxe,2,Italy,$460 ,Paid,App
+B701,Hotel Ocean Crest,Amelia Collins,2/10/2023,2/14/2023,Suite,3,USA,$840 ,Paid,Website
+B702,Hotel Sapphire Shore,Noah Mitchell,5/12/2022,5/16/2022,Deluxe,2,Australia,$470 ,Paid,App
+B703,Hotel Crystal Cove,Emma Bailey,9/22/2021,9/26/2021,Standard,1,France,$290 ,Unpaid,Walk-in
+B704,Hotel Golden Sands,Liam Roberts,3/18/2024,3/22/2024,Suite,4,India,$920 ,Paid,Travel Agency
+B705,Hotel Blue Lagoon,Sophia Wright,7/25/2020,7/29/2020,Deluxe,2,Brazil,$480 ,Paid,Website
+B706,Hotel Sunset Reef,Jackson Scott,9/1/2023,9/5/2023,Standard,1,UK,$320 ,Unpaid,App
+B707,Hotel Emerald Bay,Isabella Green,12/8/2022,12/12/2022,Deluxe,2,Germany,$510 ,Paid,Travel Agency
+B708,Hotel Coral Shores,Benjamin Adams,4/17/2021,4/21/2021,Suite,3,Canada,$810 ,Paid,Website
+B709,Hotel Moonlight Bay,Olivia Walker,1/27/2024,1/31/2024,Standard,1,Japan,$330 ,Unpaid,Walk-in
+B710,Hotel Crystal Reef,Elijah Collins,10/20/2020,10/24/2020,Deluxe,2,Italy,$450 ,Paid,App
+B711,Hotel Ocean Breeze,Lily Bennett,5/12/2023,5/16/2023,Suite,4,South Korea,$900 ,Paid,Website
+B712,Hotel Amber Cove,Daniel Morgan,5/1/2022,5/5/2022,Standard,1,USA,$310 ,Unpaid,App
+B713,Hotel Silver Sands,Sophia Fisher,9/17/2021,9/21/2021,Deluxe,2,Australia,$480 ,Paid,Travel Agency
+B714,Hotel Golden Bay,Matthew Diaz,4/2/2024,4/6/2024,Suite,3,France,$850 ,Paid,Website
+B715,Hotel Twilight Shores,Emma Hughes,7/20/2020,7/24/2020,Standard,1,India,$240 ,Unpaid,Walk-in
+B716,Hotel Blue Horizon,Noah Carter,9/10/2023,9/14/2023,Deluxe,2,Brazil,$490 ,Paid,App
+B717,Hotel Velvet Lagoon,Mia Perez,12/22/2022,12/26/2022,Suite,4,UK,$940 ,Paid,Website
+B718,Hotel Crystal Peak,James Richardson,4/5/2021,4/9/2021,Standard,1,Germany,$310 ,Unpaid,Walk-in
+B719,Hotel Ocean View,Charlotte Foster,1/19/2024,1/23/2024,Deluxe,2,Canada,$570 ,Paid,Travel Agency
+B720,Hotel Sunset Ridge,Michael Stewart,9/27/2020,10/1/2020,Suite,3,Japan,$880 ,Paid,App
+B721,Hotel Coral Sands,Olivia Price,5/5/2023,5/9/2023,Standard,1,USA,$300 ,Unpaid,Website
+B722,Hotel Sapphire Cove,Jacob Bennett,11/15/2022,11/19/2022,Deluxe,2,Australia,$500 ,Paid,App
+B723,Hotel Crystal Bay,Emily Clark,7/8/2021,7/12/2021,Suite,4,France,$930 ,Paid,Travel Agency
+B724,Hotel Ocean Breeze,Daniel Evans,3/6/2024,3/10/2024,Standard,1,India,$330 ,Unpaid,Website
+B725,Hotel Golden Sands,Isabella Murphy,6/20/2020,6/24/2020,Deluxe,2,Brazil,$470 ,Paid,Walk-in
+B726,Hotel Twilight Bay,William Turner,7/27/2023,7/31/2023,Suite,3,UK,$890 ,Paid,App
+B727,Hotel Blue Lagoon,Sophia Morris,11/4/2022,11/8/2022,Standard,1,Germany,$340 ,Unpaid,Website
+B728,Hotel Amber Waves,James Cooper,12/14/2021,12/18/2021,Deluxe,2,Canada,$500 ,Paid,Travel Agency
+B729,Hotel Silver Lake,Emma Ward,2/24/2024,2/28/2024,Suite,4,Japan,$980 ,Paid,Website
+B730,Hotel Ocean Pearl,Michael Bailey,8/11/2020,8/15/2020,Standard,1,Italy,$330 ,Unpaid,App
+B731,Hotel Crystal Harbor,Grace Foster,4/9/2023,4/13/2023,Deluxe,2,USA,$530 ,Paid,Website
+B732,Hotel Sapphire Lagoon,Lucas Rivera,10/24/2022,10/28/2022,Suite,3,Australia,$820 ,Paid,App
+B733,Hotel Golden Horizon,Madison Ramirez,12/19/2021,12/23/2021,Standard,1,France,$290 ,Unpaid,Walk-in
+B734,Hotel Blue Bay,Luke Sanchez,2/17/2024,2/21/2024,Deluxe,2,India,$480 ,Paid,Travel Agency
+B735,Hotel Sunset Cove,Ava Bell,7/5/2020,7/9/2020,Suite,4,Brazil,$900 ,Paid,Website
+B736,Hotel Emerald Sands,Noah Morgan,8/24/2023,8/28/2023,Standard,1,UK,$340 ,Unpaid,App
+B737,Hotel Coral Reef,Isabella Hughes,11/17/2022,11/21/2022,Deluxe,2,Germany,$510 ,Paid,Travel Agency
+B738,Hotel Moonlight Bay,Benjamin Foster,7/31/2021,8/4/2021,Suite,3,Canada,$790 ,Paid,Website
+B739,Hotel Crystal Shores,Amelia Diaz,3/28/2024,4/1/2024,Standard,1,Japan,$330 ,Unpaid,Walk-in
+B740,Hotel Ocean Crest,Elijah Sanders,12/5/2020,12/9/2020,Deluxe,2,Italy,$460 ,Paid,App
+B781,Hotel Ocean Breeze,Emily Davis,7/15/2023,7/19/2023,Suite,3,USA,$860 ,Paid,Website
+B782,Hotel Sapphire Bay,Daniel Clark,9/10/2022,9/14/2022,Deluxe,2,Australia,$480 ,Paid,App
+B783,Hotel Crystal Lagoon,Sophia Lewis,10/20/2021,10/24/2021,Standard,1,France,$300 ,Unpaid,Walk-in
+B784,Hotel Golden Cove,Michael Young,1/10/2024,1/14/2024,Suite,4,India,$940 ,Paid,Travel Agency
+B785,Hotel Blue Harbor,Olivia Walker,5/18/2020,5/22/2020,Deluxe,2,Brazil,$490 ,Paid,Website
+B786,Hotel Sunset Bay,James Hill,11/2/2023,11/6/2023,Standard,1,UK,$330 ,Unpaid,App
+B787,Hotel Emerald Lagoon,Isabella Scott,3/12/2022,3/16/2022,Deluxe,2,Germany,$520 ,Paid,Travel Agency
+B788,Hotel Coral Crest,Benjamin Adams,6/25/2021,6/29/2021,Suite,3,Canada,$830 ,Paid,Website
+B789,Hotel Moonlight Shore,Emma Johnson,2/15/2024,2/19/2024,Standard,1,Japan,$340 ,Unpaid,Walk-in
+B790,Hotel Crystal Wave,Liam Roberts,12/5/2020,12/9/2020,Deluxe,2,Italy,$460 ,Paid,App
+B791,Hotel Ocean Pearl,Grace Moore,8/11/2023,8/15/2023,Suite,4,South Korea,$910 ,Paid,Website
+B792,Hotel Amber Sands,Noah Carter,7/3/2022,7/7/2022,Standard,1,USA,$320 ,Unpaid,App
+B793,Hotel Silver Lagoon,Ava Martinez,11/19/2021,11/23/2021,Deluxe,2,Australia,$490 ,Paid,Travel Agency
+B794,Hotel Golden Horizon,Mason Lewis,3/8/2024,3/12/2024,Suite,3,France,$860 ,Paid,Website
+B795,Hotel Twilight Cove,Sophia Turner,6/21/2020,6/25/2020,Standard,1,India,$250 ,Unpaid,Walk-in
+B796,Hotel Blue Reef,Jacob Walker,9/9/2023,9/13/2023,Deluxe,2,Brazil,$500 ,Paid,App
+B797,Hotel Velvet Bay,Emily Hall,1/18/2022,1/22/2022,Suite,4,UK,$950 ,Paid,Website
+B798,Hotel Crystal Coast,William King,5/30/2021,6/3/2021,Standard,1,Germany,$320 ,Unpaid,Walk-in
+B799,Hotel Ocean View,Isabella Wright,2/23/2024,2/27/2024,Deluxe,2,Canada,$580 ,Paid,Travel Agency
+B800,Hotel Sunset Ridge,Ethan Scott,10/10/2020,10/14/2020,Suite,3,Japan,$890 ,Paid,App
+B801,Hotel Coral Bay,Mia Green,6/6/2023,6/10/2023,Standard,1,USA,$310 ,Unpaid,Website
+B802,Hotel Sapphire Crest,James Turner,11/21/2022,11/25/2022,Deluxe,2,Australia,$510 ,Paid,App
+B803,Hotel Crystal Sands,Olivia Edwards,8/11/2021,8/15/2021,Suite,4,France,$940 ,Paid,Travel Agency
+B804,Hotel Ocean Breeze,Alexander Morris,4/12/2024,4/16/2024,Standard,1,India,$340 ,Unpaid,Website
+B805,Hotel Golden Bay,Charlotte Lewis,7/15/2020,7/19/2020,Deluxe,2,Brazil,$480 ,Paid,Walk-in
+B806,Hotel Twilight Bay,Daniel Hall,8/29/2023,9/2/2023,Suite,3,UK,$900 ,Paid,App
+B807,Hotel Blue Lagoon,Ava Clark,12/9/2022,12/13/2022,Standard,1,Germany,$350 ,Unpaid,Website
+B808,Hotel Amber Waves,Michael Allen,10/20/2021,10/24/2021,Deluxe,2,Canada,$510 ,Paid,Travel Agency
+B809,Hotel Silver Lake,Sophia Young,3/28/2024,4/1/2024,Suite,4,Japan,$990 ,Paid,Website
+B810,Hotel Ocean Pearl,James Hernandez,9/15/2020,9/19/2020,Standard,1,Italy,$340 ,Unpaid,App
